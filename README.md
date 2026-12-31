@@ -69,6 +69,15 @@ Cada certificado tem código de verificação, página pública, QR Code e PDF.
 
 ![Página pública de verificação](imagens/certificado.png)
 
+## Meu papel
+
+O Hexavante foi meu TCC no Técnico em Informática para Internet da Fito, feito em grupo. Eu liderei o projeto e cuidei de:
+
+- Gestão do time: tarefas com prazo no ClickUp e acompanhamento das entregas
+- Arquitetura e back-end: API, banco de dados e cache
+- Front-end web, painel de moderação e versões desktop e mobile
+- Deploy, documentação e testes
+
 ## Código-fonte
 
 O Hexavante é um software proprietário e o código-fonte é privado. Este repositório serve apenas para apresentar o projeto. O acesso para avaliação pode ser solicitado ao autor.
@@ -77,4 +86,4 @@ O Hexavante é um software proprietário e o código-fonte é privado. Este repo
 
 ## Autor
 
-Nicolas Kmazzini · [github.com/nicolaskmazzini-coder](https://github.com/nicolaskmazzini-coder)
+Nicolas Kirsch Mazzini · [github.com/nicolaskmazzini-coder](https://github.com/nicolaskmazzini-coder)
